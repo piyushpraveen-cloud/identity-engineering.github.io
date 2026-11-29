@@ -3,112 +3,169 @@ layout: post
 title: "Will Superintelligence Take Our Jobs? A Security Person's View"
 date: 2026-11-29
 tags: [AI, superintelligence, workforce, identity, AI agents, future of work]
-summary: "Everyone is asking whether AI will replace us. Here is what history says, what the 2026 evidence actually shows, and why I think the real question is who holds the keys."
+summary: "Everyone is asking whether AI will replace us. Here is what history says, what the data actually shows, and why I think the real question is who holds the keys."
 ---
 
-Hardly a week goes by now without someone asking me about AI.
+Hardly a week goes by without someone asking me whether AI will take their job. My answer is shorter than people expect: look at the data, look at history, and then look at who holds the keys.
 
-A client wants to know if they still need a full operations team next year. A junior engineer asks if it is still worth learning Active Directory properly when a chatbot can explain it in seconds. A friend asks, half joking, whether their kids should bother studying computing at all.
+<div class="stats">
+  <div class="stat" style="--c:var(--cyan)"><b>88%</b><span>of organisations used AI in 2025, up from 55% in 2023</span></div>
+  <div class="stat" style="--c:var(--green)"><b>+78M</b><span>net new jobs expected worldwide by 2030</span></div>
+  <div class="stat" style="--c:var(--red)"><b>19%</b><span>employment gap for 22–25 year olds in AI-exposed jobs</span></div>
+  <div class="stat" style="--c:var(--amber)"><b>82 : 1</b><span>machine identities for every human identity</span></div>
+</div>
 
-Underneath all of these is the same worry. If superintelligence really is coming, is there still a place for us?
+## What we are actually talking about
 
-I don't have a crystal ball. What I do have is fourteen years of looking at systems and asking three questions. What can this thing actually do? Where does it break? And who holds the keys? I think those questions are just as useful here as they are in a PAM design review.
+| Term | Plain meaning | Here today? |
+|---|---|---|
+| Generative AI | Models that write text, code and images on request | Yes |
+| AI agents | AI that takes actions using tools, accounts and APIs | Yes, early |
+| AGI | AI that can do most thinking work a skilled person can | No |
+| Superintelligence | AI clearly better than the best humans at nearly everything | No |
 
-## First, what are we even talking about?
-
-The terms get thrown around loosely, so here is how I use them.
-
-Most of what we have today is **generative AI**: models that write text and code and make images when you ask. On top of that we now have **AI agents**, which don't just answer but go and do things, using tools and accounts and APIs. **AGI** usually means a system that can handle most of the thinking work a skilled person can. **Superintelligence** goes further: something clearly better than the best humans at nearly everything that takes brainpower.
-
-We have the first two. We don't have the last two. The whole debate is really about how quickly, or whether, we get from here to there.
+The debate is about how fast, and whether, we get from the top two rows to the bottom two.
 
 ## We have been scared of this before
 
-Every big wave of automation has come with the same fear, and it's worth remembering how those stories actually ended.
+| When | Technology | The fear | What actually happened |
+|---|---|---|---|
+| 1811–1816 | Power looms | Weavers will starve | Skilled weavers lost out, but cheap cloth grew the industry far beyond its old size |
+| 1970s–2000s | Cash machines (ATMs) | Bank tellers are finished | Each branch needed fewer tellers, so banks opened 43% more urban branches and the job moved to customer service ([Bessen, IMF](https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm)) |
+| 1979 onwards | Spreadsheets | Bookkeepers are obsolete | Clerk jobs shrank; demand for analysts and accountants grew |
+| 1997 and 2016 | Deep Blue and AlphaGo | Human thinking is beaten | More people play chess than ever, and the best train with engines |
 
-In the 1810s the Luddites smashed the new weaving machines in the north of England. We remember them as people who hated progress, but that isn't quite fair. They were skilled workers watching their income vanish with no say in it and nothing to catch them. They were right that their craft would lose its value. What they couldn't see was that cheap cloth would create so much demand that the textile industry would end up employing far more people than before. Just not them, and not on the same terms.
+The pattern is consistent. Machines take tasks first, jobs reshape around them, and total work usually grows. But the people who lose out are rarely the people who gain, and "it worked out on average" means little if it didn't work out for you.
 
-Then there's the ATM, which I find the most interesting example. When cash machines spread in the 1970s and 80s, everyone assumed bank tellers were finished. Each branch did need fewer tellers. But that made branches cheaper to run, so banks opened more of them, and for decades the total number of tellers in the US barely moved. The economist James Bessen has written a lot about this. The job didn't disappear. It turned from counting cash into selling and helping customers.
+## What the data says now
 
-The spreadsheet did something similar. VisiCalc in 1979, and later Excel, let one person do in an afternoon what used to take a room of clerks a week. A lot of those clerk jobs did go. But once analysis became cheap, companies wanted much more of it, and the number of analysts and accountants grew.
+Adoption is no longer the question. Almost every large organisation is using AI.
 
-And of course there were the moments that felt like the end of human thinking. Deep Blue beat Kasparov at chess in 1997. AlphaGo beat Lee Sedol at Go in 2016. People said the game was over, literally. Today more people play chess than ever, and the best players use engines as sparring partners.
+<figure class="chart">
+  <p class="ct">Organisations using AI</p>
+  <p class="cs">Share of surveyed organisations reporting AI use</p>
+  <svg viewBox="0 0 520 250" role="img" aria-label="Bar chart: 55% of organisations used AI in 2023, 78% in 2024 and 88% in 2025">
+    <line class="grid" x1="50" y1="30" x2="510" y2="30"/><line class="grid" x1="50" y1="75" x2="510" y2="75"/><line class="grid" x1="50" y1="120" x2="510" y2="120"/><line class="grid" x1="50" y1="165" x2="510" y2="165"/><line class="axis" x1="50" y1="210" x2="510" y2="210"/>
+    <text x="42" y="34" text-anchor="end">100%</text><text x="42" y="79" text-anchor="end">75%</text><text x="42" y="124" text-anchor="end">50%</text><text x="42" y="169" text-anchor="end">25%</text>
+    <rect class="bar muted" x="80" y="111" width="90" height="99" rx="3"/><rect class="bar muted" x="235" y="69.6" width="90" height="140.4" rx="3"/><rect class="bar" x="390" y="51.6" width="90" height="158.4" rx="3"/>
+    <text class="v" x="125" y="103" text-anchor="middle">55%</text><text class="v" x="280" y="61.6" text-anchor="middle">78%</text><text class="v" x="435" y="43.6" text-anchor="middle">88%</text>
+    <text x="125" y="232" text-anchor="middle">2023</text><text x="280" y="232" text-anchor="middle">2024</text><text x="435" y="232" text-anchor="middle">2025</text>
+  </svg>
+  <figcaption>Source: Stanford HAI <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report/economy">AI Index 2025</a> and <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/economy">AI Index 2026</a>, economy chapters.</figcaption>
+</figure>
 
-So the pattern is fairly clear. Machines take over tasks first, jobs get reshaped around them, and overall there tends to be more work, not less. But I don't want to make that sound comfortable. The people who lose out in these shifts are very often not the people who benefit. Some never earn what they used to. "It worked out on average" means very little if you are the one it didn't work out for.
+Yet jobs have not collapsed. The World Economic Forum's survey of more than 1,000 employers expects churn, not a cliff.
 
-## What's actually happening right now
+<figure class="chart">
+  <p class="ct">Jobs created and displaced worldwide, 2025–2030</p>
+  <p class="cs">Employer expectations, millions of jobs</p>
+  <svg viewBox="0 0 520 150" role="img" aria-label="Bar chart: 170 million jobs created, 92 million displaced, net gain of 78 million by 2030">
+    <text x="110" y="35" text-anchor="end">Created</text><rect class="bar bar3" x="120" y="15" width="330" height="30" rx="3"/><text class="v" x="458" y="35">170M</text>
+    <text x="110" y="80" text-anchor="end">Displaced</text><rect class="bar bar2" x="120" y="60" width="178.6" height="30" rx="3"/><text class="v" x="306.6" y="80">92M</text>
+    <text x="110" y="125" text-anchor="end">Net change</text><rect class="bar" x="120" y="105" width="151.4" height="30" rx="3"/><text class="v" x="279.4" y="125">+78M</text>
+  </svg>
+  <figcaption>Source: World Economic Forum, <a href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/">Future of Jobs Report 2025</a>. Employers also expect 39% of workers' core skills to change by 2030.</figcaption>
+</figure>
 
-The current wave really goes back to a 2017 paper from Google, "Attention Is All You Need", which introduced the transformer architecture behind today's language models. Most people didn't notice until ChatGPT arrived in November 2022. Since then things have moved fast. Models write decent code, work through long problems, use tools, and increasingly act on their own.
+The pain is landing in one place: young people. Stanford's Digital Economy Lab, using ADP payroll data through June 2026, found that employment of 22 to 25 year olds in the most AI-exposed jobs is about **19% below** where it would otherwise be. It happens mostly through less hiring, not layoffs. Where AI is used to help people, employment is flat or rising ([Stanford, August 2026 update](https://digitaleconomy.stanford.edu/news/canariesaug26/)).
 
-So have the jobs gone? Not in the way the headlines suggest. But not "nothing to see here" either.
+That matches what I see. The tasks AI does best (first drafts, summaries, simple analysis, basic scripts) are exactly the ones juniors used to learn on.
 
-Research from the Stanford Digital Economy Lab and the OECD finds no sign yet of AI wiping out jobs across the economy. Where it gets uncomfortable is with young people. Stanford's work on payroll data shows that 22 to 25 year olds in the most AI-exposed jobs are doing noticeably worse than you would expect. The drop is sharpest where companies use AI to automate the work outright. Where AI is used to help people do their jobs, employment is holding up or even rising.
+## When does superintelligence arrive?
 
-That fits what I see. The tasks AI is good at today are exactly the ones we used to hand to juniors: first drafts, summaries, basic analysis, simple scripts. Those are also the tasks people learned on.
+Nobody knows, and the experts disagree by decades.
 
-Looking ahead, the World Economic Forum's Future of Jobs Report 2025 expects around 92 million roles to be displaced by 2030 and about 170 million new ones to appear. On paper that's a healthy net gain. In real life it's tens of millions of people having to change what they do.
+<figure class="chart">
+  <p class="ct">What AI researchers expect</p>
+  <p class="cs">Year by which researchers give a 50% chance of each milestone</p>
+  <svg viewBox="0 0 520 190" role="img" aria-label="Timeline: in the 2023 survey researchers gave a 50% chance that AI beats humans at every task by 2047, 13 years sooner than the 2022 survey's 2060. They gave a 50% chance that every job is fully automatable by 2116.">
+    <line class="axis" x1="30" y1="100" x2="490" y2="100"/>
+    <line class="grid" x1="30" y1="95" x2="30" y2="105"/><line class="grid" x1="122" y1="95" x2="122" y2="105"/><line class="grid" x1="214" y1="95" x2="214" y2="105"/><line class="grid" x1="306" y1="95" x2="306" y2="105"/><line class="grid" x1="398" y1="95" x2="398" y2="105"/><line class="grid" x1="490" y1="95" x2="490" y2="105"/>
+    <text x="30" y="122" text-anchor="middle">2020</text><text x="122" y="122" text-anchor="middle">2040</text><text x="214" y="122" text-anchor="middle">2060</text><text x="306" y="122" text-anchor="middle">2080</text><text x="398" y="122" text-anchor="middle">2100</text><text x="490" y="122" text-anchor="middle">2120</text>
+    <path class="arc" d="M210,92 Q184,66 160,92"/>
+    <text x="186" y="74" text-anchor="middle" class="note">13 years sooner</text>
+    <circle class="dot muted" cx="57.6" cy="100" r="6"/><text x="57.6" y="150" text-anchor="middle">Today</text>
+    <circle class="dot" cx="154.2" cy="100" r="7"/><text class="v" x="140" y="30">2047: AI beats humans</text><text class="v" x="140" y="46">at every task (2023 survey)</text>
+    <circle class="dot muted" cx="214" cy="100" r="6"/><text x="214" y="150" text-anchor="middle">2060 (2022 survey)</text>
+    <circle class="dot dot2" cx="471.6" cy="100" r="7"/><text class="v" x="490" y="150" text-anchor="end">2116: every job is</text><text class="v" x="490" y="166" text-anchor="end">fully automatable</text>
+  </svg>
+  <figcaption>Source: Grace et al., <a href="https://arxiv.org/abs/2401.02843">Thousands of AI Authors on the Future of AI</a> (2,778 researchers, published in JAIR 2025).</figcaption>
+</figure>
 
-On superintelligence itself, opinions are all over the place. Some heads of the big AI labs talk about extremely capable systems arriving before 2030. Plenty of researchers think it will take much longer, and surveys of AI researchers have put even odds on "better than humans at everything" decades away. Lab predictions have slipped before, too, and the people making them have obvious reasons to sound optimistic. My own view is to plan for fast change without betting the business on any particular date.
+AI lab leaders talk about far shorter timelines, some before 2030. They also have every reason to sound optimistic, and past lab targets have slipped. My advice is to plan for fast change without betting the business on any single date.
 
 ## Why I see this as an identity problem
 
-This is the part that people outside security tend to miss.
+AI doesn't just change who does the work. It changes who, or what, holds access. An agent that reads email, raises tickets and changes cloud settings needs credentials, and that makes it a privileged identity.
 
-AI doesn't just change who does the work. It changes who, or what, has access.
+<figure class="chart">
+  <p class="ct">Machines already hold the keys</p>
+  <p class="cs">Survey of 2,600 security decision-makers in 18 countries</p>
+  <svg viewBox="0 0 520 250" role="img" aria-label="Bar chart: 88% still define privileged users as human-only; 68% have no identity security controls for AI; 42% of machine identities have sensitive access versus 37% of human identities">
+    <text x="0" y="16">Still define privileged users as human-only</text><rect class="bar bar2" x="0" y="24" width="369.6" height="18" rx="3"/><text class="v" x="377.6" y="38">88%</text>
+    <text x="0" y="74">Have no identity security controls for AI</text><rect class="bar bar2" x="0" y="82" width="285.6" height="18" rx="3"/><text class="v" x="293.6" y="96">68%</text>
+    <text x="0" y="132">Machine identities with sensitive access</text><rect class="bar" x="0" y="140" width="176.4" height="18" rx="3"/><text class="v" x="184.4" y="154">42%</text>
+    <text x="0" y="190">Human identities with sensitive access</text><rect class="bar muted" x="0" y="198" width="155.4" height="18" rx="3"/><text class="v" x="163.4" y="212">37%</text>
+  </svg>
+  <figcaption>Source: CyberArk, <a href="https://www.businesswire.com/news/home/20250423817886/en/Machine-Identities-Outnumber-Humans-by-More-Than-80-to-1-New-Report-Exposes-the-Exponential-Threats-of-Fragmented-Identity-Security">2025 Identity Security Landscape</a>. Vendor-commissioned survey by Vanson Bourne.</figcaption>
+</figure>
 
-An AI agent that reads your email, raises tickets and changes cloud settings needs credentials to do any of that. That makes it an identity, and often a very powerful one. CyberArk's research last year found machine identities already outnumber human ones by more than 80 to 1. Yet most organisations I speak to still only think of people as "privileged".
+In my [Uber breach analysis](/breaches/uber-breach-2022/), one admin password in a script opened everything. Now picture that mistake inside an AI agent: a long-lived key, broad rights, no clear owner, running all night. Unlike a script, an agent can be talked into things. Simon Willison calls the danger the [lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/): an agent with private data, exposure to untrusted content, and a way to send data out.
 
-When I wrote about the Uber breach, the turning point was an admin password sitting in a PowerShell script on a file share. Now imagine the same mistake with an AI agent. It has a long-lived API key with broad rights. Nobody quite remembers who set it up. It runs all night. And unlike a script, it can be talked into things. A poisoned document or a web page with hidden instructions (prompt injection) can turn a helpful agent into the attacker's hands, working at machine speed before anyone is awake to notice.
+The fix is not new thinking. It is the identity discipline we already know, applied to a new kind of user:
 
-Attackers get these tools as well. Phishing emails are better written. Cloning someone's voice for a fake helpdesk call is cheap. The kind of social engineering that got the Uber contractor to approve that MFA prompt becomes something you can run at scale.
-
-None of this needs brand new thinking. It needs us to apply what we already know, properly, to a new kind of user:
-
-| What to do | What it looks like for AI agents |
+| Control | What it means for an AI agent |
 |---|---|
-| Know what you have | Keep a register of every agent, who owns it, what it is for and what it can touch |
-| Least privilege | Give it the rights it needs for its job and nothing extra |
-| Just-in-time access | Grant elevated rights for the task, then take them away |
-| No secrets lying around | No keys in prompts, code or config. Pull them from a vault when needed |
-| A human in the loop | Someone approves anything high impact, like deleting data or moving money |
-| Watch the sessions | Log every action and alert when behaviour looks off |
-| A kill switch | Be able to shut an agent down and revoke its credentials in minutes |
-| Breakglass that doesn't need AI | Your emergency access should never depend on an AI system working |
+| Inventory | A register of every agent, its owner, its purpose and its permissions |
+| Least privilege | Only the rights its task needs |
+| Just-in-time access | Elevated rights for the task, removed afterwards |
+| No standing secrets | No keys in prompts, code or config; fetch from a vault at run time |
+| Human approval | A person approves high-impact actions such as deleting data or moving money |
+| Session monitoring | Every action logged, with alerts on unusual behaviour |
+| Kill switch | Disable the agent and revoke its credentials in minutes |
+| Independent breakglass | Emergency access that never depends on an AI system ([how to build one](/blog/breakglass-whitepaper/)) |
 
 ## So, will it replace us?
 
-My honest answer: it will take over a lot of tasks, change almost every job, and get rid of some jobs completely. What it won't remove, at least not soon, is the need for people who can weigh things up, make the call and own the consequences.
+It will take over many tasks, change almost every job and remove some jobs entirely. What it won't remove soon is the need for people who weigh things up, make the call and own the consequences.
 
-Take three roles I know well.
+| Role | What AI absorbs | What stays human |
+|---|---|---|
+| SOC analyst | Alert triage, false positives, ticket write-ups | Deciding to pull a production server at 3am; explaining it to the board |
+| PAM engineer | Onboarding, connectors, reports | Designing breakglass, choosing custodians, judging risk in a merger |
+| Graduate | The junior tasks they used to learn on | Nothing, unless we redesign how juniors learn |
 
-**The SOC analyst.** A lot of tier-one work is triaging alerts, closing false positives and writing up tickets. AI already handles plenty of that, and the classic tier-one job is going to shrink. But someone still has to decide whether to pull a production server off the network at 3am. Someone has to stand in front of the board and explain what happened. I expect analysts to move up into investigation, threat hunting and supervising the agents that do the grunt work.
+The last row worries me most. Companies that stop hiring juniors save money this year and have no experts in ten years.
 
-**The PAM engineer.** Onboarding accounts, writing connectors and building reports can mostly be automated. Deciding how a breakglass process should work, who should be a custodian, or how much risk to accept during a merger is a different kind of work. That's about trust and context, and it will stay with people for a long time.
+## Three ways this could go
 
-**The graduate.** This is the one that keeps me up at night. If AI does all the junior work, how does anyone become a senior? Companies that stop hiring juniors will save money this year and have no experts in ten years. I think this is one of the biggest leadership problems we are going to face, and very few people are talking about it.
+| Scenario | What it looks like | Signal to watch |
+|---|---|---|
+| Steady progress | Agents become normal tools; most jobs change, new roles appear in AI governance and assurance | Adoption keeps rising while employment holds |
+| Fast take-off | Expert-level AI across many fields within a few years; rapid disruption of knowledge work | Lab timelines start being met, not missed |
+| Stall | Cost, data or reliability limits slow progress; AI ends up like the spreadsheet | Benchmarks plateau and spending cools |
 
-## Where this could go
+In every scenario, whoever controls the identities and permissions of AI systems controls what those systems can do.
 
-Nobody knows which way this will break, so I find it more useful to think in a few rough scenarios.
+## What I would do now
 
-**It keeps improving at roughly today's pace.** Agents become normal workplace tools. Most jobs change, some shrink, and new ones appear in AI operations, governance and assurance. This is the ATM story again, just faster.
+- **Security leaders:** treat every AI agent as a privileged identity from day one, bring agents into PAM and identity governance, and test them against prompt injection. Keep hiring juniors.
+- **Early-career people:** go deep on fundamentals, use AI daily so you learn where it fails, and build skills close to decisions: risk, architecture and incident leadership.
+- **Business leaders:** judge AI by what it improves, not only by roles removed, and ask your security team: *if one of our AI agents went rogue tonight, how fast could we stop it?*
 
-**It takes off.** Systems reach expert level in many fields within a few years. Knowledge work gets disrupted quickly and at scale, and governments come under real pressure to rethink safety nets. In this world, keeping AI systems under control stops being a technical detail and becomes the main risk.
+## Research worth reading
 
-**It stalls.** Cost, data or reliability limits slow things down. AI ends up a bit like the spreadsheet: everywhere, genuinely useful, but with a person still owning the result.
-
-Whichever way it goes, a few things look true to me. Whoever controls the identities and permissions of AI systems controls what those systems can do. Trust, accountability and judgement keep their value. And the people who learn to work alongside AI will do better than those who ignore it or are frightened of it.
-
-## What I'd do now
-
-If you lead a security team, start treating every AI agent as a privileged identity today, not after the first incident. Bring agents into your PAM and identity governance programmes. Write down what data and systems they are allowed to touch. Test them against prompt injection the same way you would pen test anything else. And please keep hiring juniors. Give them roles where they learn by supervising AI rather than being replaced by it.
-
-If you're early in your career, go deep on the fundamentals. AI makes shallow knowledge cheap and deep knowledge rare. Use these tools every day so you learn where they fall over. And build skills that sit close to decisions: risk, architecture, leading an incident, explaining things clearly to people who aren't technical.
-
-If you run a business, judge AI by what it improves, not just by how many roles it removes. Plan the reskilling before you plan the cuts. And ask your security team one question: if one of our AI agents went rogue tonight, how quickly could we stop it?
-
-If they can't answer, that's where I would start.
+| Research | From | Why read it |
+|---|---|---|
+| [Canaries in the Coal Mine (August 2026 update)](https://digitaleconomy.stanford.edu/news/canariesaug26/) | Stanford Digital Economy Lab | The best payroll evidence on AI and young workers |
+| [AI Index 2026: Economy](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) | Stanford HAI | Adoption, investment and productivity data |
+| [Future of Jobs Report 2025](https://www.weforum.org/publications/the-future-of-jobs-report-2025/) | World Economic Forum | Employer expectations for jobs and skills to 2030 |
+| [Thousands of AI Authors on the Future of AI](https://arxiv.org/abs/2401.02843) | Grace et al. | The largest survey of AI researchers on timelines |
+| [Toil and Technology](https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm) | James Bessen, IMF | Why automation moves jobs rather than ending them |
+| [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) | OWASP | The main security risks of AI agents |
+| [The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) | Simon Willison | The clearest explanation of how agents leak data |
+| [2025 Identity Security Landscape](https://www.businesswire.com/news/home/20250423817886/en/Machine-Identities-Outnumber-Humans-by-More-Than-80-to-1-New-Report-Exposes-the-Exponential-Threats-of-Fragmented-Identity-Security) | CyberArk | Machine identity growth and AI access risk |
 
 The machines are getting smarter. Our job is to make sure the keys stay in the right hands.
 
-*Sources include the Stanford Digital Economy Lab, the OECD, the World Economic Forum's Future of Jobs Report 2025, CyberArk's identity security research and public statements by AI lab leaders. Forecasts are forecasts, not facts. The views are my own.*
+*Forecasts are forecasts, not facts. Survey figures are as reported by their publishers. The views are my own.*
