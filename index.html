@@ -22,6 +22,30 @@ og_type: website
   </div>
 </div>
 
+{% if site.featured.url %}{% assign featured = site.documents | where: "url", site.featured.url | first %}{% endif %}
+{% if featured %}
+{% assign f_words = featured.content | strip_html | number_of_words %}
+{% assign f_mins = f_words | divided_by: 200 | plus: 1 %}
+<section id="featured" class="featured" aria-labelledby="featured-title">
+  <article class="feature">
+    <div>
+      <p class="flag">Featured</p>
+      <h2 id="featured-title"><a href="{{ featured.url | relative_url }}">{{ featured.title }}</a></h2>
+      <p class="summary">{{ featured.summary }}</p>
+      <p class="meta">{{ featured.date | date: "%-d %B %Y" }} · {{ f_mins }} min read</p>
+      <div class="chips">{% for t in featured.tags limit: 4 %}<span class="chip">{{ t }}</span>{% endfor %}</div>
+      <div class="btns"><a class="btn primary" href="{{ featured.url | relative_url }}">Read the article</a></div>
+    </div>
+    {% if site.featured.quote %}
+    <blockquote>
+      <p>{{ site.featured.quote }}</p>
+      <cite>From the article</cite>
+    </blockquote>
+    {% endif %}
+  </article>
+</section>
+{% endif %}
+
 <section id="hub">
   <h2>Browse the hub</h2>
   <p class="sub">Everything is grouped by format. New material is added as I learn and write.</p>
@@ -41,7 +65,7 @@ og_type: website
       </a>
       {% endif %}
     </article>
-    <article class="card live" style="--c:var(--green); grid-column: 1 / -1;" data-keywords="blog opinion strategy identity privileged leadership zero trust breakglass whitepaper">
+    <article class="card live" style="--c:var(--green); grid-column: 1 / -1;" data-keywords="blog opinion strategy identity privileged leadership zero trust breakglass whitepaper ai superintelligence workforce agents">
       <div>
         <p class="status on">Available to read</p>
         <h3>Blog</h3>
