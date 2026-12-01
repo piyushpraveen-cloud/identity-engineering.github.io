@@ -21,10 +21,11 @@ I spend my working life asking one question about systems: where are the secrets
 
 When you press enter, your words do not go to one place. They pass through a chain of systems. Each one is a place where data can be stored and each store is something an attacker can target.
 
-<figure class="chart">
+<figure class="chart scroll">
   <p class="ct">Where a prompt can be stored</p>
   <p class="cs">A typical path for a business AI assistant, with the main risk at each stop</p>
-  <svg viewBox="0 0 520 270" role="img" aria-label="Diagram of six places a prompt can be stored: your device, the network, the provider's logs, a retrieval store of embeddings, agent memory and tools, then training and human review">
+  <p class="swipe">Swipe sideways to see the whole diagram</p>
+  <div class="scroller"><svg viewBox="0 0 520 270" role="img" aria-label="Diagram of six places a prompt can be stored: your device, the network, the provider's logs, a retrieval store of embeddings, agent memory and tools, then training and human review">
     <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" style="fill:var(--muted)"/></marker></defs>
     <rect x="5" y="10" width="150" height="96" rx="6" style="fill:var(--bg);stroke:var(--line)"/><rect class="bar" x="5" y="10" width="150" height="4" rx="2"/>
     <text class="v" x="16" y="36" style="font-size:13px">1. Your device</text><text x="16" y="58" style="font-size:11px">App history, cache</text><text class="note" x="16" y="84" style="font-size:11px">Lost or shared device</text>
@@ -41,7 +42,7 @@ When you press enter, your words do not go to one place. They pass through a cha
     <line x1="157" y1="58" x2="181" y2="58" class="axis" marker-end="url(#ah)"/><line x1="337" y1="58" x2="361" y2="58" class="axis" marker-end="url(#ah)"/>
     <line x1="440" y1="108" x2="440" y2="160" class="axis" marker-end="url(#ah)"/>
     <line x1="363" y1="212" x2="339" y2="212" class="axis" marker-end="url(#ah)"/><line x1="183" y1="212" x2="159" y2="212" class="axis" marker-end="url(#ah)"/>
-  </svg>
+  </svg></div>
   <figcaption>Amber text shows the main risk at each stop. Stops 4 to 6 only apply when a tool uses retrieval, agents or training on your data.</figcaption>
 </figure>
 
