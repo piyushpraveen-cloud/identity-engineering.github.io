@@ -2,14 +2,28 @@
 
 A running log of changes to piyushpraveen.com. Newest first.
 
+## 2026-12-01
+
+### Added
+- **Blog post:** `_blog/where-your-ai-data-goes.md`, "Where Does Your Data Go When You Talk to AI?". It covers where prompts are stored (device, transit, provider logs, vector stores, agent memory, training), provider retention terms, research on sensitive data in prompts, four real incidents and a risk to control map. Live at `/blog/where-your-ai-data-goes/`.
+
+### Changed
+- **`_config.yml`:** the homepage Featured highlight now shows the new AI data storage article.
+
 ## 2026-11-29
 
 ### Added
-- **Blog post:** `_blog/superintelligence-and-the-workforce.md`, "Will Superintelligence Take Our Jobs? A Security Person's View". It covers the history of automation (Luddites, ATMs, spreadsheets, Deep Blue, AlphaGo), the 2026 evidence on AI and jobs, AI agents as privileged identities, and three future scenarios. Live at `/blog/superintelligence-and-the-workforce/`.
+- **Blog post:** `_blog/superintelligence-and-the-workforce.md`, "Will Superintelligence Take Our Jobs? A Security Person's View". Live at `/blog/superintelligence-and-the-workforce/`.
+- **Homepage Featured highlight:** a section under the search bar that shows one chosen post with a pull quote. Set in `_config.yml` under `featured`.
+- **Post styles:** tables, charts and key figure cards for every post (`assets/style.css`).
 - **CHANGELOG.md:** this file.
 
+### Changed
+- **Superintelligence post:** rewritten shorter with four sourced charts, six tables and a linked research list.
+
 ### Fixed
-- **`_layouts/post.html`:** blog posts used to show an "All breach analyses" back link. They now link to "All blog posts". Breach analyses are unchanged.
+- **`_layouts/post.html`:** blog posts now link back to "All blog posts" instead of "All breach analyses".
+- **`_layouts/default.html`:** the stylesheet link carries a version stamp so browsers load new styles straight after each update.
 
 ## 2026-10-14
 - Blog post: "Independent Breakglass for Critical Access".
