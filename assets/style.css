@@ -166,3 +166,11 @@ button.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink
   .chart{padding:1rem .8rem .8rem}
   .chart svg text{font-size:15px}
 }
+
+/* wide diagrams keep full size on phones and scroll sideways */
+.chart .swipe{display:none;margin:0 0 .6rem;font:500 .76rem var(--mono);color:var(--amber)}
+@media (max-width:560px){
+  .chart.scroll .scroller{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:.4rem}
+  .chart.scroll svg{width:520px;max-width:none}
+  .chart.scroll .swipe{display:block}
+}
