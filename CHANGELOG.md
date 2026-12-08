@@ -2,21 +2,20 @@
 
 A running log of changes to piyushpraveen.com. Newest first.
 
-## 2026-12-10
-
-### Added
-- **Guide:** `_blog/cyberark-self-hosted-to-privilege-cloud.md`, "Migrating CyberArk PAM Self-Hosted to Privilege Cloud: A Step by Step Guide". Twelve steps from planning to decommissioning, based on CyberArk's documented migration process, with an architecture diagram, an example timeline and a go and no go checklist. Live at `/blog/cyberark-self-hosted-to-privilege-cloud/`.
-
-### Changed
-- **`_config.yml`:** the homepage Featured highlight now shows the CyberArk migration guide.
-
 ## 2026-12-08
 
 ### Added
+- **Article:** `_blog/inside-the-ai-data-centre.md`, "Inside the AI Data Centre: How Your Data Travels, Where It Lives and How Safe It Really Is". Covers the journey from device to data centre, storage tiers, data classification, end to end controls, an assessment of how secure it is and what it means for the security industry. Includes animated diagrams. Live at `/blog/inside-the-ai-data-centre/`.
+- **Guide:** `_blog/cyberark-self-hosted-to-privilege-cloud.md`, "Migrating CyberArk PAM Self-Hosted to Privilege Cloud: A Step by Step Guide". Twelve steps from planning to decommissioning, based on CyberArk's documented migration process, with an architecture diagram, an example timeline and a go and no go checklist. Live at `/blog/cyberark-self-hosted-to-privilege-cloud/`.
 - **Research paper:** `_blog/planning-a-security-assessment.md`, "How to Plan a Security Assessment That Actually Changes Something". It compares NIST CSF 2.0, ISO/IEC 27001, the NCSC CAF and CIS Controls, sets out a seven phase method with a risk matrix and uses Verizon DBIR and UK breaches survey data. Live at `/blog/planning-a-security-assessment/`.
+- **Chart animations:** bars that grow, a turning ring and pulsing markers, all switched off for readers who prefer reduced motion (`assets/style.css`).
 
 ### Changed
-- **`_config.yml`:** the homepage Featured highlight now shows the security assessment paper.
+- **`_config.yml`:** the homepage Featured highlight now shows the AI data centre article. Earlier the same day it showed the security assessment paper, then the CyberArk guide.
+
+### Fixed
+- **Inline code:** code and long URLs now wrap on phones instead of widening the page (`assets/style.css`).
+- **CyberArk guide date:** corrected from 10 December to 8 December.
 
 ## 2026-12-01
 
