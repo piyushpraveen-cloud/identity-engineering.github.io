@@ -177,3 +177,12 @@ button.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink
 
 /* inline code: readable and wraps long paths and URLs on small screens */
 .post-body code{font:500 .88em var(--mono);background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:.05rem .3rem;overflow-wrap:anywhere;word-break:break-word}
+
+/* gentle animation for diagrams; switched off when the reader prefers reduced motion */
+.chart .grow{transform-box:fill-box;transform-origin:left center;animation:chartgrow 1.6s ease-out both}
+.chart .spin{transform-box:fill-box;transform-origin:center;animation:chartspin 40s linear infinite}
+.chart .pulse{animation:chartpulse 2.4s ease-in-out infinite}
+@keyframes chartgrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes chartspin{to{transform:rotate(360deg)}}
+@keyframes chartpulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.chart .grow,.chart .spin,.chart .pulse{animation:none}.chart .moving{display:none}}
