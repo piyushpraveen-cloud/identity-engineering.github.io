@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Migrating CyberArk PAM Self-Hosted to Privilege Cloud: A Step by Step Guide"
-date: 2026-12-10
+date: 2026-12-08
 tags: [CyberArk, Privilege Cloud, PAM, migration, ISPSS, privileged access]
 summary: "A detailed, practical guide to moving from CyberArk PAM Self-Hosted to Privilege Cloud on Shared Services. Twelve steps from planning to decommissioning, with the prerequisites, commands, checks and traps I watch for on real migrations."
 ---
