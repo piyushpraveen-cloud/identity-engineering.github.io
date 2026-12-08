@@ -3,8 +3,8 @@ url: https://piyushpraveen.com
 markdown: kramdown
 # Homepage highlight. Change url to feature a different post, or delete these lines to hide it.
 featured:
-  url: /blog/where-your-ai-data-goes/
-  quote: "Every prompt is data, every log is a database and every agent is an identity."
+  url: /blog/planning-a-security-assessment/
+  quote: "An assessment is not a measurement exercise. It is a decision support exercise."
 future: true
 collections:
   breaches:
