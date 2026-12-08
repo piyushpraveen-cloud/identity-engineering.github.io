@@ -3,8 +3,8 @@ url: https://piyushpraveen.com
 markdown: kramdown
 # Homepage highlight. Change url to feature a different post, or delete these lines to hide it.
 featured:
-  url: /blog/cyberark-self-hosted-to-privilege-cloud/
-  quote: "The tooling is good. The migrations that go wrong do so because of everything around it."
+  url: /blog/inside-the-ai-data-centre/
+  quote: "Data has to be decrypted to be processed. That moment in memory is where the hardest security problems live."
 future: true
 collections:
   breaches:
