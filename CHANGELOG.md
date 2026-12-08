@@ -2,6 +2,14 @@
 
 A running log of changes to piyushpraveen.com. Newest first.
 
+## 2026-12-10
+
+### Added
+- **Guide:** `_blog/cyberark-self-hosted-to-privilege-cloud.md`, "Migrating CyberArk PAM Self-Hosted to Privilege Cloud: A Step by Step Guide". Twelve steps from planning to decommissioning, based on CyberArk's documented migration process, with an architecture diagram, an example timeline and a go and no go checklist. Live at `/blog/cyberark-self-hosted-to-privilege-cloud/`.
+
+### Changed
+- **`_config.yml`:** the homepage Featured highlight now shows the CyberArk migration guide.
+
 ## 2026-12-08
 
 ### Added
