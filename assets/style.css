@@ -174,3 +174,6 @@ button.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink
   .chart.scroll svg{width:520px;max-width:none}
   .chart.scroll .swipe{display:block}
 }
+
+/* inline code: readable and wraps long paths and URLs on small screens */
+.post-body code{font:500 .88em var(--mono);background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:.05rem .3rem;overflow-wrap:anywhere;word-break:break-word}
