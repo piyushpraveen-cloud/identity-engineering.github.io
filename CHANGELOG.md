@@ -2,6 +2,14 @@
 
 A running log of changes to piyushpraveen.com. Newest first.
 
+## 2026-12-08
+
+### Added
+- **Research paper:** `_blog/planning-a-security-assessment.md`, "How to Plan a Security Assessment That Actually Changes Something". It compares NIST CSF 2.0, ISO/IEC 27001, the NCSC CAF and CIS Controls, sets out a seven phase method with a risk matrix and uses Verizon DBIR and UK breaches survey data. Live at `/blog/planning-a-security-assessment/`.
+
+### Changed
+- **`_config.yml`:** the homepage Featured highlight now shows the security assessment paper.
+
 ## 2026-12-01
 
 ### Added
@@ -9,6 +17,7 @@ A running log of changes to piyushpraveen.com. Newest first.
 
 ### Changed
 - **`_config.yml`:** the homepage Featured highlight now shows the new AI data storage article.
+- **Wide diagrams on phones:** diagrams marked `chart scroll` keep their full size and scroll sideways on small screens, with a swipe hint (`assets/style.css`).
 
 ## 2026-11-29
 
