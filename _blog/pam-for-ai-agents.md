@@ -53,7 +53,7 @@ This is not theoretical. In a 2025 survey of 353 IT professionals carried out by
     <text x="0" y="138" style="font-size:11px">Enabled data downloads</text><rect class="bar grow" x="200" y="126" width="96" height="18" rx="3"/><text class="v" x="302" y="139" style="font-size:11px">32%</text>
     <text x="0" y="174" style="font-size:11px">Shared data inappropriately</text><rect class="bar grow" x="200" y="162" width="93" height="18" rx="3"/><text class="v" x="299" y="175" style="font-size:11px">31%</text>
     <text x="0" y="210" style="font-size:11px">Revealed credentials</text><rect class="bar bar2 grow" x="200" y="198" width="69" height="18" rx="3"/><text class="v" x="275" y="211" style="font-size:11px">23%</text>
-    <text x="196" y="242" class="axis" style="font-size:10px">0%</text><text x="268" y="242" style="font-size:10px">25%</text><text x="343" y="242" style="font-size:10px">50%</text><text x="418" y="242" style="font-size:10px">75%</text>
+    <text x="194" y="242" style="font-size:10px">0%</text><text x="268" y="242" style="font-size:10px">25%</text><text x="343" y="242" style="font-size:10px">50%</text><text x="418" y="242" style="font-size:10px">75%</text>
   </svg>
   <figcaption>Source: SailPoint, "AI agents: The new attack surface", 2025. Survey of 353 IT professionals by Dimensional Research. Self-reported figures.</figcaption>
 </figure>
