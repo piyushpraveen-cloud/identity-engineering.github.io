@@ -2,6 +2,14 @@
 
 A running log of changes to piyushpraveen.com. Newest first.
 
+## 2026-12-14
+
+### Added
+- **Article:** `_blog/pam-for-ai-agents.md`, "PAM for AI Agents: Your Newest Privileged Users Never Sleep". Explains why AI agents are privileged users, with survey data from CyberArk, SailPoint and Gartner, three real incidents (Replit, EchoLeak, Salesloft Drift), an animated just-in-time access diagram, eight controls, a classic PAM mapping and a 90-day plan. Live at `/blog/pam-for-ai-agents/`.
+
+### Changed
+- **`_config.yml`:** the homepage Featured highlight now shows the PAM for AI Agents article.
+
 ## 2026-12-08
 
 ### Added
