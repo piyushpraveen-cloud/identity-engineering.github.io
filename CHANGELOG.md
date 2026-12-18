@@ -2,6 +2,14 @@
 
 A running log of changes to piyushpraveen.com. Newest first.
 
+## 2026-12-18
+
+### Added
+- **Article:** `_blog/pam-vendors-ai-agent-security-compared.md`, "AI Security in PAM: How the Gartner PAM Vendors Secure AI Agents". Compares the AI agent controls of Idira (CyberArk), BeyondTrust, Delinea, Keeper and Saviynt using one live example, with a comparison table, a chart separating AI for security from security for AI agents and eight questions to ask vendors. Live at `/blog/pam-vendors-ai-agent-security-compared/`.
+
+### Changed
+- **`_config.yml`:** the homepage Featured highlight now shows the PAM vendor comparison article.
+
 ## 2026-12-14
 
 ### Added
