@@ -5,6 +5,10 @@ markdown: kramdown
 featured:
   url: /blog/pam-vendors-ai-agent-security-compared/
   quote: "Every PAM vendor now ships something for AI agents. The real question is who decides on each action, not just on the login."
+  badge: "New"
+  hook: "Which PAM vendor would actually stop a rogue AI agent? One live example, five products and one side-by-side table."
+  jump_url: "#the-comparison-table"
+  jump_label: "Jump to the comparison table"
 future: true
 collections:
   breaches:
