@@ -5,7 +5,7 @@ summary: Fundamentals, handwritten notes, breach analyses and current topics in 
 og_type: website
 ---
 {% assign latest = site.breaches | sort: "date" | reverse | first %}
-{% assign latest_post = site.blog | sort: "date" | reverse | first %}
+{% assign latest_post = site.blog | where_exp: "p", "p.topic != 'current'" | sort: "date" | reverse | first %}
 <div class="hero">
   <h1>Cyber Security Knowledge Hub</h1>
   <p class="lead">Fundamentals. Notes. Breach analyses. Current topics. Written by Piyush Praveen to learn and to share.</p>
@@ -29,12 +29,13 @@ og_type: website
 <section id="featured" class="featured" aria-labelledby="featured-title">
   <article class="feature">
     <div>
-      <p class="flag">Featured</p>
+      <p class="flag">Featured{% if featured.topic == "current" %} · Current topic{% endif %}{% if site.featured.badge %} <span class="newpill">{{ site.featured.badge }}</span>{% endif %}</p>
       <h2 id="featured-title"><a href="{{ featured.url | relative_url }}">{{ featured.title }}</a></h2>
+      {% if site.featured.hook %}<p class="hook">{{ site.featured.hook }}</p>{% endif %}
       <p class="summary">{{ featured.summary }}</p>
       <p class="meta">{{ featured.date | date: "%-d %B %Y" }} · {{ f_mins }} min read</p>
       <div class="chips">{% for t in featured.tags limit: 4 %}<span class="chip">{{ t }}</span>{% endfor %}</div>
-      <div class="btns"><a class="btn primary" href="{{ featured.url | relative_url }}">Read the article</a></div>
+      <div class="btns"><a class="btn primary" href="{{ featured.url | relative_url }}">Read the article</a>{% if site.featured.jump_url %} <a class="btn" href="{{ featured.url | relative_url }}{{ site.featured.jump_url }}">{{ site.featured.jump_label }}</a>{% endif %}</div>
     </div>
     {% if site.featured.quote %}
     <blockquote>
@@ -50,6 +51,29 @@ og_type: website
   <h2>Browse the hub</h2>
   <p class="sub">Everything is grouped by format. New material is added as I learn and write.</p>
   <div class="hub">
+    {% assign current_list = site.blog | where: "topic", "current" | sort: "date" | reverse %}
+    {% assign current_top = current_list | first %}
+    {% if current_top %}
+    <article class="card live current" style="--c:var(--amber); grid-column: 1 / -1;" data-keywords="current news vulnerabilities cve regulation trends threats cloud ai agents pam vendors gartner">
+      <div>
+        <p class="status on">Available to read</p>
+        <h3>Current topics</h3>
+        <p>Short and dated takes on new vulnerabilities and regulation and trends.</p>
+        <div class="btns"><a class="btn primary" href="{{ current_top.url | relative_url }}">Read the latest topic</a></div>
+      </div>
+      <a class="latest" href="{{ current_top.url | relative_url }}">
+        <p class="meta"><span class="newpill">New</span> Latest topic</p>
+        <h4>{{ current_top.title }}</h4>
+        <p>{{ current_top.summary }}</p>
+      </a>
+    </article>
+    {% else %}
+    <article class="card" style="--c:var(--amber)" data-keywords="current news vulnerabilities cve regulation trends threats cloud">
+      <p class="status">Coming soon</p>
+      <h3>Current topics</h3>
+      <p>Short and dated takes on new vulnerabilities and regulation and trends.</p>
+    </article>
+    {% endif %}
     <article class="card live" style="--c:var(--red); grid-column: 1 / -1;" data-keywords="breach breaches incident threats attack mfa identity privileged uber">
       <div>
         <p class="status on">Available to read</p>
@@ -89,11 +113,6 @@ og_type: website
       <p class="status">Coming soon</p>
       <h3>Handwritten notes</h3>
       <p>Scanned notes and diagrams grouped by topic and free to download.</p>
-    </article>
-    <article class="card" style="--c:var(--amber)" data-keywords="current news vulnerabilities cve regulation trends threats cloud">
-      <p class="status">Coming soon</p>
-      <h3>Current topics</h3>
-      <p>Short and dated takes on new vulnerabilities and regulation and trends.</p>
     </article>
   </div>
   <p class="empty" id="empty" hidden>Nothing here on that topic yet. It is on the list. <button type="button" id="reset">Clear search</button></p>
