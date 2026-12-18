@@ -3,8 +3,8 @@ url: https://piyushpraveen.com
 markdown: kramdown
 # Homepage highlight. Change url to feature a different post, or delete these lines to hide it.
 featured:
-  url: /blog/pam-for-ai-agents/
-  quote: "AI agents are privileged users in everything but name. An instruction is not a control."
+  url: /blog/pam-vendors-ai-agent-security-compared/
+  quote: "Every PAM vendor now ships something for AI agents. The real question is who decides on each action, not just on the login."
 future: true
 collections:
   breaches:
