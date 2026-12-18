@@ -186,3 +186,12 @@ button.chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink
 @keyframes chartspin{to{transform:rotate(360deg)}}
 @keyframes chartpulse{0%,100%{opacity:.35}50%{opacity:1}}
 @media (prefers-reduced-motion:reduce){.chart .grow,.chart .spin,.chart .pulse{animation:none}.chart .moving{display:none}}
+/* Featured highlight: New badge, teaser line and soft glow */
+.newpill{display:inline-block;padding:.15rem .55rem;margin-left:.35rem;border-radius:999px;background:var(--red);color:#fff;font:700 .7rem/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;vertical-align:middle;animation:newpulse 2s ease-in-out infinite}
+.feature .hook{margin:0 0 .8rem;font:600 1.2rem/1.4 var(--head);color:var(--amber)}
+.feature{animation:featureglow 4s ease-in-out infinite}
+.card.current{border-top:3px solid var(--amber)}
+.latest .meta .newpill{margin:0 .4rem 0 0}
+@keyframes featureglow{0%,100%{box-shadow:0 0 0 rgba(255,180,58,0)}50%{box-shadow:0 0 30px rgba(255,180,58,.25)}}
+@keyframes newpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,107,122,.55)}50%{box-shadow:0 0 0 6px rgba(255,107,122,0)}}
+@media (prefers-reduced-motion:reduce){.newpill,.feature{animation:none}}
