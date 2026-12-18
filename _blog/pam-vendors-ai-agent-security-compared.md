@@ -2,6 +2,7 @@
 layout: post
 title: "AI Security in PAM: How the Gartner PAM Vendors Secure AI Agents"
 date: 2026-12-18
+topic: current
 tags: [PAM, AI agents, agentic AI, Gartner, CyberArk, Idira, BeyondTrust, Delinea, Keeper, Saviynt, MCP]
 summary: "Every major PAM vendor now has an answer for AI agents. I compared what Idira (CyberArk), BeyondTrust, Delinea, Keeper and Saviynt actually ship, using one realistic example to show how each would handle an AI agent that needs production access."
 ---
