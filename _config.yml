@@ -3,12 +3,12 @@ url: https://piyushpraveen.com
 markdown: kramdown
 # Homepage highlight. Change url to feature a different post, or delete these lines to hide it.
 featured:
-  url: /blog/ai-data-journey-simulation/
-  quote: "Sensitive and privileged are not the same thing. Watch your prompt travel and see where each decision is made."
+  url: /blog/ai-security-regulation-global-map/
+  quote: "You do not need five compliance programmes. You need one good control set and a way to show it five times."
   badge: "New"
-  hook: "Press Play and follow your prompt from a laptop to an AI data centre. Five animated scenarios, a classifier to try and every step mapped to AAISM."
-  jump_url: "#run-the-simulation"
-  jump_label: "Run the simulation"
+  hook: "EU AI Act, DORA, MAS, NIST, FSB and more on one map. Who checks your AI security, what they want for AI agents and how firms are passing."
+  jump_url: "#the-master-mapping"
+  jump_label: "Jump to the master mapping"
 future: true
 collections:
   breaches:
