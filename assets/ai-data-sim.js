@@ -367,7 +367,7 @@
       { re: /(diagnosis|medical record|nhs number|blood test)/gi, c: "res", x: "block", why: "Health information, a special category under UK GDPR" },
       { re: /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+[.][A-Za-z]{2,}/g, c: "conf", x: "mask", why: "An email address", rep: "[EMAIL]" },
       { re: /(07[0-9]{3}[ ]?[0-9]{6}|[+]44[ ]?7[0-9]{3}[ ]?[0-9]{6})/g, c: "conf", x: "mask", why: "A UK mobile number", rep: "[PHONE]" },
-      { re: /(internal only|confidential|do not share|roadmap|salary|board pack|draft)/gi, c: "int", x: "allow", why: "An internal business marker" }
+      { re: /(internal only|confidential|do not share|roadmap|salary|board pack)/gi, c: "int", x: "allow", why: "An internal business marker" }
     ];
     var RANK = { pub: 0, int: 1, conf: 2, res: 3, priv: 4 };
     var XRANK = { allow: 0, mask: 1, hold: 2, block: 3 };
