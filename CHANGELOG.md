@@ -2,6 +2,15 @@
 
 A running log of changes to piyushpraveen.com. Newest first.
 
+## 2026-12-19
+
+### Added
+- **Article:** `_blog/ai-data-journey-simulation.md`, "Follow Your Prompt: An Interactive Simulation of Data on Its Way to an AI Data Centre". Five animated scenarios show how a prompt is classified, when data counts as privileged and how actions are allowed, masked, blocked or held for a human. Every step is mapped to the three ISACA AAISM domains. Marked as a current topic. Live at `/blog/ai-data-journey-simulation/`.
+- **`assets/ai-data-sim.js`:** the script behind the simulation and the in-browser prompt classifier. It runs entirely in the reader's browser and sends nothing anywhere.
+
+### Changed
+- **`_config.yml`:** the homepage Featured highlight now shows the simulation, with a "New" badge, a teaser line and a button that jumps straight to it.
+
 ## 2026-12-18
 
 ### Added
