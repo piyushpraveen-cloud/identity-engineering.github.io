@@ -5,11 +5,12 @@ A running log of changes to piyushpraveen.com. Newest first.
 ## 2026-12-19
 
 ### Added
+- **Article:** `_blog/ai-security-regulation-global-map.md`, "Who Regulates AI Security? A Global Map of the Rules, the Regulators and How Firms Are Complying". Maps AI security and agentic AI requirements across the EU, UK, US, Canada, Singapore, the rest of Asia Pacific and global bodies, with a timeline, a master mapping table, a control crosswalk, one live example through five rulebooks and evidence of how firms are complying. Marked as a current topic. Live at `/blog/ai-security-regulation-global-map/`.
 - **Article:** `_blog/ai-data-journey-simulation.md`, "Follow Your Prompt: An Interactive Simulation of Data on Its Way to an AI Data Centre". Five animated scenarios show how a prompt is classified, when data counts as privileged and how actions are allowed, masked, blocked or held for a human. Every step is mapped to the three ISACA AAISM domains. Marked as a current topic. Live at `/blog/ai-data-journey-simulation/`.
 - **`assets/ai-data-sim.js`:** the script behind the simulation and the in-browser prompt classifier. It runs entirely in the reader's browser and sends nothing anywhere.
 
 ### Changed
-- **`_config.yml`:** the homepage Featured highlight now shows the simulation, with a "New" badge, a teaser line and a button that jumps straight to it.
+- **`_config.yml`:** the homepage Featured highlight showed the simulation first. It now shows the global AI regulation map, with a "New" badge, a teaser line and a button that jumps to the master mapping table.
 
 ## 2026-12-18
 
